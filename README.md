@@ -47,4 +47,4 @@
 ## Контакты
 
 - Почта: iovlgrigorev@edu.hse.ru
-- Telegram: @твой_телеграм
+- Telegram: @riks1s
