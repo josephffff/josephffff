@@ -14,7 +14,7 @@
 | [customer-segments](https://github.com/josephffff/customer-segments) | RFM-сегментация: 30% клиентов интернет-магазина приносят 72,8% выручки, ещё 12,9% покупали часто, но давно не возвращаются — их стоит возвращать первыми |
 | [analyst-vacancies](https://github.com/josephffff/analyst-vacancies) | Вакансии аналитиков данных в Москве и Петербурге, 2026: SQL упомянут в 59,5% вакансий, медианная зарплата 115 тыс. руб. |
 | [retention-sql](https://github.com/josephffff/retention-sql) | Когортный анализ на SQL: из новых клиентов за 90 дней возвращаются 43,3%, медиана до второго заказа — 50 дней |
-| [python-basics](https://github.com/josephffff/python-basics) | Задачи по Python: условия, списки, строки, циклы, функции |
+| [python-basics](https://github.com/josephffff/python-basics) | Учебные задачи по Python с курса НИУ ВШЭ, разложенные по темам: циклы и условия, списки и строки, функции |
 
 ## Навыки
 
